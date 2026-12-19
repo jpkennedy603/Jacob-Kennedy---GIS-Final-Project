@@ -19,10 +19,9 @@ In order to map this data to investigate my research questions, I downloaded mul
 2) Car dealership location data, which I downloaded as a GeoJSON file from ArcGIS.com, specifically from a map created by Melissa Hanson using SafeGraph—last updated in September 2024
 3) 2019 Census Bureau data, which I downloaded as the block groups shapefile for the state of NJ, as well as Census data that was used for this project (income and population).
 
-Static Map 1 - Choropleth Map of Median Income by Munipality in NJ, with Gas station locations in Red.
-<iframe src='mayhem_ball_map.html' width = '500' height = '500' ><</iframe>
-
 
 To make these datasets mappable, I needed to perform a spatial join between the gas station location data and the NJ municipality shapefile. I also needed to merge datasets a few times. Specifically, I needed to merge the gas station-with-municipalities file with the counts of gas stations in each municipality, and then merge this new file with Census income data.  
 
 
+Static Map 1 - Choropleth Map of Median Income by Municipality in NJ, with Gas station locations in Red.
+<iframe src='gas_location_NJ_Income.jpeg' width = '500' height = '500' ><</iframe>
