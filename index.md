@@ -1,7 +1,7 @@
 ## Jacob Kennedy - Geographic Information Systems for Public Informatics
 
-Professor Wenwen Zhang
-December 10th, 2026
+Professor Wenwen Zhang, 
+ December 10th, 2026
 
 This repository outlines my research for the Geographic Information Systems Final Project. This research used datasets on gas station and car dealership locations in NJ, as well as the 2019 NJ Census tract data.
 
