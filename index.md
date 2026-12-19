@@ -23,5 +23,5 @@ In order to map this data to investigate my research questions, I downloaded mul
 To make these datasets mappable, I needed to perform a spatial join between the gas station location data and the NJ municipality shapefile. I also needed to merge datasets a few times. Specifically, I needed to merge the gas station-with-municipalities file with the counts of gas stations in each municipality, and then merge this new file with Census income data.  
 
 
-Static Map 1 - Choropleth Map of Median Income by Municipality in NJ, with Gas station locations in Red.
-<iframe src='gas_location_NJ_Income.jpeg' width = '500' height = '500' ><</iframe>
+![Static Map 1 - Choropleth Map of Median Income by Municipality in NJ, with Gas station locations in Red.
+](gas_location_NJ_Income.jpeg)
