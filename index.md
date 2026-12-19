@@ -13,7 +13,7 @@ My final research questions were as follows:
 2. Is there a correlation between a higher median income and higher gas station concentration?
 3. Are gas stations located in proximity to car dealerships?
 
-In order to map this data to investigate my research questions, I downloaded multiple datasets:
+To map this data to investigate my research questions, I downloaded multiple datasets:
 
 1) Gas Station location data, which I downloaded as a GeoJSON file from the New Jersey Department of Environmental Protection Bureau of GIS—last updated in September 2025.
 2) Car dealership location data, which I downloaded as a GeoJSON file from ArcGIS.com, specifically from a map created by Melissa Hanson using SafeGraph—last updated in September 2024
@@ -23,14 +23,17 @@ In order to map this data to investigate my research questions, I downloaded mul
 To make these datasets mappable, I needed to perform a spatial join between the gas station location data and the NJ municipality shapefile. I also needed to merge datasets a few times. Specifically, I needed to merge the gas station-with-municipalities file with the counts of gas stations in each municipality, and then merge this new file with Census income data.  
 
 
-![Static Map 1 - Choropleth Map of Median Income by Municipality in NJ, with Gas station locations in Red.
+![Static Map 1 - Choropleth Map of Median Income (in $ USD) by Municipality in NJ, with Gas station locations in Red.
 ](gas_location_NJ_Income.jpeg)
 
 
+This map highlights areas of low reliability (CV > 40) in black with a hatched pattern, and areas with no information in gray. As this map shows, many gas stations are concentrated in the Northeastern region of the state, near the NJ/NYC border. Many of these areas are shaded in blue and green, indicating they have a lower median income based on census data. Another cluster of gas stations is situated in the Southwestern part of NJ, bordering Philadelphia. In many Central regions of the state, where the average income is between $119K and $250K, there is a lower concentration of gas stations. Based on these locations, it appears that gas stations are concentrated in more urban areas, or more populated areas near highways. To investigate this further, a second, normalized map was created to show the gas station count by population density.
 
-![Static Map 2 - Choropleth Map of Gas Station Counts in NJ per 10,000 people by Municipality.
+
+![Static Map 2 - Choropleth Map of Gas Station Counts in NJ per 10,000 people by municipality.
 ](gas_per_10K_by_municipality.jpeg)
 
 
+As mentioned prior, this map shows the gas station spread per 10,000 people. While the first map indicates a hyper-concentration of gas stations in urban areas (North NJ, Philadelphia area), the normalized version of the map appears much more scattered than initially expected. Because the ratio was calculated by dividing the number of gas stations per municipality by the population (then multiplying by 10,000), Areas with a low gas station count and low population (like in the South-Central part of the state, also known as the 'Pine Barrens') tended to have a high gas station count per 10,000 people. 
 
 <iframe src='INTERACTIVE - nj_gas&dealership_by_population_and_income.html' width = '500' height = '500' ><</iframe>
