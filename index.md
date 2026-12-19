@@ -1,7 +1,6 @@
-#GIS Final Project
 ## Jacob Kennedy - Geographic Information Systems for Public Informatics
-##Professor Wenwen Zhang
-##December 10th, 2026
+#Professor Wenwen Zhang
+#December 10th, 2026
 This repository outlines my research for the Geographic Information Systems Final Project. This research used datasets on gas station and car dealership locations in NJ, as well as the 2019 NJ Census tract data.
 
 I was particularly interested in the relationship between gas station location and income and population density. I also wanted to see whether there was a pattern between gas station locations and car dealership locations.
