@@ -25,3 +25,12 @@ To make these datasets mappable, I needed to perform a spatial join between the 
 
 ![Static Map 1 - Choropleth Map of Median Income by Municipality in NJ, with Gas station locations in Red.
 ](gas_location_NJ_Income.jpeg)
+
+
+
+![Static Map 2 - Choropleth Map of Gas Station Counts in NJ per 10,000 people by Municipality.
+](gas_per_10K_by_municipality.jpeg)
+
+
+
+<iframe src='INTERACTIVE - nj_gas&dealership_by_population_and_income.html' width = '500' height = '500' ><</iframe>
