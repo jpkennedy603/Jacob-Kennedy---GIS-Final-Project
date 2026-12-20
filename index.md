@@ -34,7 +34,7 @@ This map highlights areas of low reliability (CV > 40) in black with a hatched p
 ](gas_per_10K_by_municipality.jpeg)
 
 
-As mentioned prior, this map shows the gas station spread per 10,000 people. While the first map indicates a hyper-concentration of gas stations in urban areas (North NJ, Philadelphia area), the normalized version appears much more scattered than initially expected. Because the ratio was calculated by dividing the number of gas stations per municipality by the population (then multiplying by 10,000), Areas with a low gas station count and low population (like in the South-Central part of the state, also known as the 'Pine Barrens') tended to have a high gas station count per 10,000 people. 
+As mentioned previously, this map shows the gas station spread per 10,000 people. While the first map indicates a hyper-concentration of gas stations in urban areas (North NJ, Philadelphia area), the normalized version appears much more scattered than initially expected. Because the ratio was calculated by dividing the number of gas stations per municipality by the population (then multiplying by 10,000), Areas with a low gas station count and low population (like in the South-Central part of the state, also known as the 'Pine Barrens') tended to have a high gas station count per 10,000 people. 
 
 
 <div style="display: flex; justify-content: center; width: 100%;">
