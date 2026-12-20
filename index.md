@@ -49,7 +49,7 @@ As mentioned previously, this map shows the gas station spread per 10,000 people
 
 </div>
 
-The above is an interactive map that synthesizes all the data I analyzed. With 3 prominent layers, the map enables a choropleth layer of median household income in NJ, gas station locations, and car dealership locations. Upon hovering over each gas station or dealership point, the map displays the site name and the town (or county, if applicable). When hovering over each municipality, the map displays the census tract name. Upon clicking it, the population, median income, gas station count, and density per 10,000 people are also shown. 
+The above is an interactive map that synthesizes all the data I analyzed. With 3 prominent layers, the map enables a choropleth layer of median household income in NJ, gas station locations, and car dealership locations. Upon hovering over each gas station or dealership point, the map displays the site name and the town (or county, if applicable). When hovering over each municipality, the map displays the census tract name. Upon clicking it, the population, median income, gas station count, and density per 10,000 people are also shown. The gas stations are shown in red points, and the car dealerships are shown in navy.
 
 When all layers are activated, it can be seen that the placement of gas stations and car dealerships in NJ are very correlated. While there are fewer dealerships than gas stations, there is also a concentration of car dealerships in highly populated regions (North NJ and the Philadelphia area) compared to areas in South Central NJ (the Pine Barrens). Additionally, many of the points form a line on the map, indicating they are along the same road. 
 
