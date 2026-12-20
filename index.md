@@ -37,8 +37,17 @@ This map highlights areas of low reliability (CV > 40) in black with a hatched p
 As mentioned prior, this map shows the gas station spread per 10,000 people. While the first map indicates a hyper-concentration of gas stations in urban areas (North NJ, Philadelphia area), the normalized version appears much more scattered than initially expected. Because the ratio was calculated by dividing the number of gas stations per municipality by the population (then multiplying by 10,000), Areas with a low gas station count and low population (like in the South-Central part of the state, also known as the 'Pine Barrens') tended to have a high gas station count per 10,000 people. 
 
 
-<iframe src='INTERACTIVE - nj_gas&dealership_by_population_and_income.html' width = '500' height = '500' ></iframe>
+<div style="display: flex; justify-content: center; width: 100%;">
 
+  <iframe
+    src="INTERACTIVE - nj_gas&dealership_by_population_and_income.html"
+    width="800"
+    height="600"
+    style="border: none;"
+    title="NJ Gas Stations and Dealerships Interactive Map">
+  </iframe>
+
+</div>
 
 The above is an interactive map that synthesizes all the data I analyzed. With 3 prominent layers, the map enables a choropleth layer of median household income in NJ, gas station locations, and car dealership locations. Upon hovering over each gas station or dealership point, the map displays the site name and the town (or county, if applicable). When hovering over each municipality, the map displays the census tract name. Upon clicking it, the population, median income, gas station count, and density per 10,000 people are also shown. 
 
